@@ -1,0 +1,1 @@
+Participants are recruited through an MTurk HIT with a link that leads them to the LIONESS website. This website contains the experimental program and a database for storing decisions. Participants interact via their web browsers. The experimenter can track the progress of the experiment with the control panel
